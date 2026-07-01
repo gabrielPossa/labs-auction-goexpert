@@ -47,6 +47,7 @@ type Auction struct {
 	Condition   ProductCondition
 	Status      AuctionStatus
 	Timestamp   time.Time
+	CloseAt     time.Time
 }
 
 type ProductCondition int
