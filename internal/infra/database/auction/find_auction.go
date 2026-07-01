@@ -29,6 +29,7 @@ func (ar *AuctionRepository) FindAuctionById(
 		Condition:   auctionEntityMongo.Condition,
 		Status:      auctionEntityMongo.Status,
 		Timestamp:   time.Unix(auctionEntityMongo.Timestamp, 0),
+		CloseAt:     time.Unix(auctionEntityMongo.CloseAt, 0),
 	}, nil
 }
 
